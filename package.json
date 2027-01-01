@@ -62,7 +62,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-json": "^5.0.0",
     "eslint-plugin-n8n-nodes-base": "^2.0.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "gulp": "^5.0.1",
     "prettier": "^3.10.3",
     "typescript": "^7.1.2",
